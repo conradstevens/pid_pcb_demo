@@ -4470,6 +4470,166 @@
 		(color 0 0 0 0)
 		(uuid "dd4351ca-bc79-42fa-b123-725725d89e45")
 	)
+	(no_connect
+		(at 214.63 111.76)
+		(uuid "03a85040-0964-4d03-9c1e-6fef9d9e11f7")
+	)
+	(no_connect
+		(at 250.19 111.76)
+		(uuid "1afe16fe-030a-479b-9c7b-7438271bd9bc")
+	)
+	(no_connect
+		(at 214.63 77.47)
+		(uuid "1dda5ab1-5e98-4582-8fcf-745f0b9b0db8")
+	)
+	(no_connect
+		(at 214.63 99.06)
+		(uuid "1fc9ff0a-ba2c-4489-9dc1-5eb11bbd1457")
+	)
+	(no_connect
+		(at 250.19 124.46)
+		(uuid "243ffd9f-2646-4839-b31f-27983e10394f")
+	)
+	(no_connect
+		(at 250.19 99.06)
+		(uuid "3848887d-106f-4f79-8583-6413e8e733e6")
+	)
+	(no_connect
+		(at 250.19 101.6)
+		(uuid "397b0649-c953-4c87-b842-f9aa2cbf3928")
+	)
+	(no_connect
+		(at 214.63 119.38)
+		(uuid "4cd768da-78b2-4db9-b954-558f1ba37860")
+	)
+	(no_connect
+		(at 214.63 86.36)
+		(uuid "5e55da92-0ff1-4eab-8492-599f1e31cf9d")
+	)
+	(no_connect
+		(at 250.19 66.04)
+		(uuid "637acaa2-388e-4462-8f4e-472ab41eb533")
+	)
+	(no_connect
+		(at 250.19 114.3)
+		(uuid "6384d439-b555-4e79-a609-31b6fbbe7b99")
+	)
+	(no_connect
+		(at 250.19 73.66)
+		(uuid "7160cdb6-4af7-439e-873e-44a9a5b8be8d")
+	)
+	(no_connect
+		(at 250.19 48.26)
+		(uuid "71b31c82-5de6-485c-8dce-3364dc1cce7b")
+	)
+	(no_connect
+		(at 214.63 93.98)
+		(uuid "72e55a44-3d6f-43ac-ae55-47d9aef761e1")
+	)
+	(no_connect
+		(at 250.19 76.2)
+		(uuid "82a55311-1ccf-4ba2-9942-72a7839eb65a")
+	)
+	(no_connect
+		(at 214.63 69.85)
+		(uuid "86c62231-1504-454a-89ae-88e7fb304d04")
+	)
+	(no_connect
+		(at 250.19 53.34)
+		(uuid "87a437e8-5cdc-46f3-a469-114e4568137e")
+	)
+	(no_connect
+		(at 250.19 121.92)
+		(uuid "98eef3e3-f355-4700-b4a7-aa514d200a2d")
+	)
+	(no_connect
+		(at 250.19 96.52)
+		(uuid "9c3370cb-9049-485a-a4e9-7f5a914e7818")
+	)
+	(no_connect
+		(at 250.19 119.38)
+		(uuid "9dee230e-4849-4d05-b10d-bcc5d2f767f3")
+	)
+	(no_connect
+		(at 214.63 106.68)
+		(uuid "b8cca59e-dbe5-45d0-af74-ffbd5bcce53f")
+	)
+	(no_connect
+		(at 250.19 116.84)
+		(uuid "ba01a8fc-8ac4-44f2-a452-39d13fc87308")
+	)
+	(no_connect
+		(at 214.63 81.28)
+		(uuid "c23eea56-23cd-4cdc-83aa-69b9cb420a8f")
+	)
+	(no_connect
+		(at 214.63 72.39)
+		(uuid "c6c5c940-cacf-4a75-a634-473338720f9d")
+	)
+	(no_connect
+		(at 214.63 116.84)
+		(uuid "c9b202c9-6838-4735-96b6-bc69bab6257e")
+	)
+	(no_connect
+		(at 250.19 45.72)
+		(uuid "ca0bb844-dc6f-4c46-bc0e-9df605a852b4")
+	)
+	(no_connect
+		(at 214.63 104.14)
+		(uuid "cd008a9c-7259-4433-a133-ab9047ad80ce")
+	)
+	(no_connect
+		(at 250.19 50.8)
+		(uuid "cdc000d0-af09-4d41-9c7a-0d3b94423718")
+	)
+	(no_connect
+		(at 250.19 60.96)
+		(uuid "e5409aa7-3c12-4988-84de-b5c0f54427ba")
+	)
+	(no_connect
+		(at 250.19 71.12)
+		(uuid "e7a8fa63-2814-44f9-9c86-5d9a0e80872d")
+	)
+	(no_connect
+		(at 214.63 101.6)
+		(uuid "eef754f5-ab68-433c-bc32-d297e081da64")
+	)
+	(no_connect
+		(at 214.63 91.44)
+		(uuid "ef955f00-0939-4fc9-9169-24eee1d052df")
+	)
+	(no_connect
+		(at 250.19 83.82)
+		(uuid "f18b55b1-4e89-44fc-9498-c10797e00a25")
+	)
+	(no_connect
+		(at 214.63 88.9)
+		(uuid "f4801457-81c3-4eee-9ade-477e64479581")
+	)
+	(no_connect
+		(at 250.19 68.58)
+		(uuid "f5b711c8-ced4-4a3e-8a5a-064be8e29fa3")
+	)
+	(no_connect
+		(at 214.63 83.82)
+		(uuid "f5d55c3f-2ecf-49db-b4d9-6c293a1b5d1f")
+	)
+	(no_connect
+		(at 214.63 114.3)
+		(uuid "fd88d1a8-0954-4f36-8a0a-520e69c0ef0c")
+	)
+	(no_connect
+		(at 214.63 109.22)
+		(uuid "ff123082-c1aa-4df9-93eb-bc5a9c1eac58")
+	)
+	(no_connect
+		(at 214.63 96.52)
+		(uuid "ff605332-bb9f-4e90-8bfd-c097e5b29b0a")
+	)
+	(no_connect
+		(at 250.19 93.98)
+		(uuid "ffe8f617-b57d-49fc-ab4d-dc313b18218f")
+	)
 	(wire
 		(pts
 			(xy 48.26 96.52) (xy 48.26 99.06)
@@ -5748,7 +5908,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x-0190_6P_TopMnt_Horizontal"
 			(at 45.72 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5759,7 +5919,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/gct/USB4125-GF-A/13547388?s=N4IgTCBcDaIKoGUBCAWAjGArCAugXyA"
 			(at 41.91 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6314,7 +6474,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 106.3752 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6325,7 +6485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/murata-electronics/GRM21BR61E106KA73L/2334874?s=N4IgTCBcDaIIwAYCuAxABGArANTQDUwCU0EAOBTEAXQF8g"
 			(at 105.41 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7175,7 +7335,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 46.99 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -7349,7 +7509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 63.5 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7361,7 +7521,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/bel-fuse-inc/0ZCJ0050FF2G/4156133?s=N4IgjCBcoGwBwCYqgMZQGYEMA2BnApgDQgD2UA2iAKwAMNABALYCCIAusQA4AuUIAqgDsAltwDy6ALL5MuAK4AnfCAC%2BK4kkiUACgBUAwvSUFu3TACNs%2BeujkF6tGi3pgENGOxVA"
 			(at 62.23 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7432,7 +7592,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 209.8548 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7443,7 +7603,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21A475KOFNNNE/3886723?s=N4IgTCBcDaICwDoDsBXAYgAgIwDYBqGAGgKwBKGADABwXEgC6AvkA"
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7670,7 +7830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 122.8852 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7681,7 +7841,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 121.92 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -7830,7 +7990,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 150.622 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -7841,7 +8001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/stackpole-electronics-inc/RMCF0805FT1K20/1760625?s=N4IgTCBcDaIIwDowGsAEAGAHOgrKgTgKYDOAlsQC4D2%2BIAugL5A"
 			(at 152.4 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7990,7 +8150,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 112.7252 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8001,7 +8161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/kemet/C0805C103K5RECAUTO/8640479?s=N4IgTCBcDaIIwAYB2AxABAVgQNTQDQHYAlNBADgQxAF0BfIA"
 			(at 111.76 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -8072,7 +8232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 69.342 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -8083,7 +8243,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/panasonic-industry/ERJ-6GEYJ512V/46122?s=N4IgTCBcDaIKwDoCMBrABABgBwbmgTgKYDOAlsQC4D2%2BIAugL5A"
 			(at 71.12 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -8154,7 +8314,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 109.982 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -8165,7 +8325,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/vishay-dale/CRCW080510K0FKEA/1175751?s=N4IgTCBcDaIIwAYDWACBAOBBWFAnApgM4CWhALgPa4gC6AvkA"
 			(at 111.76 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8391,7 +8551,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical"
 			(at 48.26 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8402,7 +8562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/dfrobot/DFR0650/12324929?s=N4IgTCBcDaIPIBkCiARABARjADgB4DYAWNAZQAUBJEAXQF8g"
 			(at 48.26 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -8477,7 +8637,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "Green"
 			(at 156.21 44.7674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8488,7 +8648,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 152.4 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8499,7 +8659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/liteon/LTST-C171GKT/386793?s=N4IgTCBcDaIAwA44FYAEAKMcCMZUFkBTAFwCcBLAYwEoQBdAXyA"
 			(at 152.4 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8581,7 +8741,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 138.1252 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8592,7 +8752,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21A226MOQNNNE/3888567?s=N4IgTCBcDa5grgMQAQEYBsA1ZANArAErIAMAHMXiALoC%2BQA"
 			(at 137.16 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8663,7 +8823,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 211.328 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -8674,7 +8834,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/vishay-dale/CRCW080510K0FKEA/1175751?s=N4IgTCBcDaIIwAYDWACBAOBBWFAnApgM4CWhALgPa4gC6AvkA"
 			(at 209.55 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8979,7 +9139,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 138.1252 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -8990,7 +9150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 137.16 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9373,7 +9533,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 109.982 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -9384,7 +9544,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/vishay-dale/CRCW080510K0FKEA/1175751?s=N4IgTCBcDaIIwAYDWACBAOBBWFAnApgM4CWhALgPa4gC6AvkA"
 			(at 111.76 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -9611,7 +9771,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 202.2348 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9622,7 +9782,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 203.2 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9769,7 +9929,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
 			(at 130.81 139.446 0)
 			(hide yes)
 			(show_name no)
@@ -9780,7 +9940,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/bourns-inc/PEC11R-4220F-S0024/4499660?s=N4IgTCBcDaIEoHsAuBDATgTwAQFEB2AxggCYCmaIAugL5A"
 			(at 134.62 136.906 0)
 			(hide yes)
 			(show_name no)
@@ -9938,7 +10098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 152.0952 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9949,7 +10109,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 151.13 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10096,7 +10256,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 185.42 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10107,7 +10267,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/aratas-formerly-omron-components/B3F-1000/33150?s=N4IgTCBcDaIEIGYBiBaAjABiyAugXyA"
 			(at 185.42 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10524,7 +10684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 107.6452 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10535,7 +10695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
 			(at 106.68 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10606,7 +10766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 57.912 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -10617,7 +10777,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/panasonic-industry/ERJ-6GEYJ512V/46122?s=N4IgTCBcDaIKwDoCMBrABABgBwbmgTgKYDOAlsQC4D2%2BIAugL5A"
 			(at 59.69 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10766,7 +10926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 112.7252 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -10777,7 +10937,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.digikey.com.au/en/products/detail/kemet/C0805C103K5RECAUTO/8640479?s=N4IgTCBcDaIIwAYB2AxABAVgQNTQDQHYAlNBADgQxAF0BfIA"
 			(at 111.76 168.91 0)
 			(hide yes)
 			(show_name no)
