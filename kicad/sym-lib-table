@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "pid_demo") (type "KiCad") (uri "${KIPRJMOD}/lib/symbol_libs/pid_demo.kicad_sym") (options "") (descr ""))
+	(lib (name "Keystudio-OLED-SPI1") (type "KiCad") (uri "${KIPRJMOD}/lib/symbol_libs/Keystudio-OLED-SPI1.kicad_sym") (options "") (descr ""))
+)
