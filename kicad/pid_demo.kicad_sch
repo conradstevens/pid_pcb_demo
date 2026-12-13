@@ -5496,7 +5496,7 @@
 		)
 		(uuid "04a0f619-a0c9-48b5-b6b6-ca2aa82a3faa")
 	)
-	(label "encoder_a"
+	(label "encoder_b"
 		(at 209.55 96.52 180)
 		(effects
 			(font
@@ -5504,7 +5504,17 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "07f71188-30a3-4f55-9d28-bd51d3ffbbd8")
+		(uuid "0a85d2c2-df4a-4904-8dd3-84f94c15c0cc")
+	)
+	(label "encoder_a"
+		(at 209.55 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "184df9c6-6dfa-4053-a0c1-18e481705bcf")
 	)
 	(label "debug_nrst"
 		(at 196.85 43.18 0)
@@ -5515,16 +5525,6 @@
 			(justify left bottom)
 		)
 		(uuid "1917bd01-7290-4ee1-be1e-92fe02f5fed7")
-	)
-	(label "encoder_b"
-		(at 209.55 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1c492790-d774-4524-af4d-ff78b6d1080e")
 	)
 	(label "oled_clk"
 		(at 255.27 58.42 0)

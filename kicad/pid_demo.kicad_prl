@@ -5,17 +5,7 @@
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [
-      "+5V",
-      "+3.3V",
-      "/debug_nrst",
-      "GND",
-      "/oled_cs",
-      "/oled_clk",
-      "/oled_mosi",
-      "/oled_dc",
-      "/debug_swdio",
-      "/debug_swclk",
-      "/encoder_button_press"
+      "GND"
     ],
     "high_contrast_mode": 0,
     "net_color_mode": 1,
